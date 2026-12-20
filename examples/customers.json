@@ -1,0 +1,16 @@
+[
+  {
+    "tenure_months": 12,
+    "monthly_charges": 74.5,
+    "support_tickets": 2,
+    "contract_months": 12,
+    "uses_autopay": 1
+  },
+  {
+    "tenure_months": 3,
+    "monthly_charges": 101.0,
+    "support_tickets": 6,
+    "contract_months": 1,
+    "uses_autopay": 0
+  }
+]
